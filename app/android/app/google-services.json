@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "239959089944",
+    "firebase_url": "https://iot-security-system-a91e5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "iot-security-system-a91e5",
+    "storage_bucket": "iot-security-system-a91e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239959089944:android:49a16e79302693d6eab46d",
+        "android_client_info": {
+          "package_name": "iot.security_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "239959089944-s0e3rvl1m0dkvnq1p88pd0ovakhahou7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqIkjD7-YatO69r2M5ye_0Tkbyno7uqkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "239959089944-s0e3rvl1m0dkvnq1p88pd0ovakhahou7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

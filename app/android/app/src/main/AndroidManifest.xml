@@ -1,0 +1,56 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.app">   <!-- <<< IMPORTANT: REPLACE with your namespace from build.gradle.kts -->
+
+    <!-- Permissions Required -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Declare camera feature use (optional but recommended) -->
+    <!-- set android:required="true" if camera is absolutely essential -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+
+    <application
+        android:label="Project Athena"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <!-- <<< SET YOUR APP NAME HERE --> <!-- Comment moved outside the tag -->
+
+        <!-- Main Activity (LAUNCHER) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies the theme used while the Flutter UI initializes. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <!-- Intent filter to make this the main entry point -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Flutter Embedding Meta-Data -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+
+    <!-- Queries for interacting with other apps (e.g., text processing) -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+         <!-- Add other queries if needed, e.g., for specific browser intents -->
+    </queries>
+
+</manifest>
+
